@@ -62,8 +62,8 @@ This project demonstrates **Exploratory Data Analysis (EDA)** on the **Superstor
 ```
 Task5_Exploratory_Data_Analysis/
 │── SampleSuperstore.csv
-│── Superstore_EDA.ipynb
-│── EDA_Report.pdf
+│── Task5 EDA Notebook.ipynb
+│── Task5 EDA Results.pdf
 └── README.md
 ```
 
